@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /panel-byd
+Disallow: /panel-byd/*
+Disallow: /kontak
+
+Sitemap: https://hargabydkendari.com/sitemap.xml
